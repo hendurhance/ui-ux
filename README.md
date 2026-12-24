@@ -433,6 +433,7 @@ Times are rough, and assume a few focused hours a week. Move faster if you can, 
 | **A Comprehensive Guide To Mobile App Design** | Nick Babich | Here are many things to consider when designing for mobile. We’re sure that this detailed guide will help you get rid of that headache when building apps. | [Read](https://www.smashingmagazine.com/2018/02/comprehensive-guide-to-mobile-app-design/) |
 | **8 rules of mobile design** | UX Collective | Mobile user experience (UX) design refers to the design of positive experiences during the use of mobile devices and wearables, and applications or services running on such devices. — Interaction Design Foundation | [Read](https://uxdesign.cc/8-rules-of-mobile-design-1b8d9936c241) |
 | **10 Do’s and Dont’s of Mobile App Design** | Nick Babic | Mobile design can be a tricky subject, with many things to consider when creating a mobile app. To simplify the task, I’ve prepared some highly practical tips on what you should and what you shouldn’t do when designing mobile apps.  | [Read](https://xd.adobe.com/ideas/principles/app-design/10-dos-donts-mobile-app-design/) |
+| **Why I Built Prism After Struggling With Tamil Translations on Websites** | ThamaraiselvanS2005 | Compare five translations at the same button width and see how wrapping keeps the final word visible at larger text sizes. | [Read](https://dev.to/thamaraiselvans2005/why-i-built-prism-after-struggling-with-tamil-translations-on-websites-1jm5) |
 
 
 ##### Videos
